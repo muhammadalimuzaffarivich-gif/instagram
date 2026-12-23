@@ -1,0 +1,45 @@
+
+
+1. ASOSIY VAZIFALAR (MODULES)
+- Like moduli: maqsadli hashtag, lokatsiya yoki akkaunt postlariga layk bosish.
+- Comment moduli: postlar izohiga kirib, mavzuga mos (spam bo‘lmagan) izoh yozish.
+- Story View moduli: obunachilar yoki maqsadli auditoriya story’larini ko‘rish (ixtiyoriy: story’ga reaksiya/javob).
+
+2. XAVFSIZLIK VA LIMITLAR (ANTIBAN / RATE LIMITING)
+- Yangi akkaunt (0–14 kun):
+  * Layk: kuniga 30–60 ta (oraliq: 25–60 soniya)
+  * Izoh: kuniga 10–20 ta (oraliq: 60–180 soniya, bir xil matnni takrorlamaslik)
+  * Story ko‘rish: kuniga 50–120 ta (oraliq: 10–30 soniya)
+- O‘rta/tayyor akkaunt (14+ kun):
+  * Limitlarni bosqichma-bosqich oshirish, lekin keskin sakramaslik.
+- Majburiy qoidalar:
+  * 24/7 to‘xtovsiz ishlamaslik — kunduzi ish vaqtlari va tanaffuslar (masalan, har 1 soatda 10–20 daqiqa dam).
+  * "Action block" (vaqtinchalik cheklov) chiqsa, shu amalni 24–48 soatga to‘xtatish.
+
+3. IZOHLAR (COMMENT) SIFATI VA QOIDALARI
+- "Super!", "Nice", "👍" kabi quruq spam so‘zlardan kamroq foydalanish.
+- Kamida 5–10 xil shablon yoki mavzuga mos izoh variantlarini tayyorlash.
+- Post mazmuniga mos kelmaydigan joyga izoh yozmaslik (reklama havolasini izohga tiqishtirmaslik).
+
+4. MAQSADLI AUDITORIYA MANBALARI (TARGETING)
+- Tanlangan 5–15 ta kalit hashtag (#mavzu).
+- Sohadagi o‘xshash sahifalar obunachilari yoki faol izoh qoldiruvchilar.
+- Muayyan shahar/hudud lokatsiyalari.
+
+5. BOSQICHMA-BOSQICH YARATISH REJASI (DEVELOPMENT PLAN)
+- 1-bosqich (Tayyorgarlik):
+  * Akkauntni to‘liq rasmiylashtirish (avatar, bio, 2FA yoqish, email/telefon bog‘lash).
+  * Konfiguratsiya faylini tuzish (limitlar, pauzalar, kalit so‘zlar, izohlar ro‘yxati).
+- 2-bosqich (Story View):
+  * Tanlangan ro‘yxat yoki lenta bo‘yicha story’larni ochib ko‘rish va log yozish.
+- 3-bosqich (Like):
+  * Postlarni filtrlash (masalan, juda eski bo‘lmagan postlar) va layk bosish.
+- 4-bosqich (Comment):
+  * Izoh oynasini ochish, tasodifiy/mos matn tanlash, inson tezligida yozish va yuborish.
+- 5-bosqich (Log va nazorat):
+  * Har bir harakatni sana, vaqt, amal turi va holati (`SUCCESS` / `SKIPPED` / `BLOCKED`) bilan log faylga yozish.
+
+6. TEST VA ISHGA TUSHIRISH
+- Avval kichik limitda (masalan, 5 layk, 3 izoh, 10 story) test qilish.
+- Loglarni tekshirish: xatoliklar va cheklovlar bormi?
+- Faqat barqaror ishlagandan keyin kundalik ish rejimiga o‘tkazish.
